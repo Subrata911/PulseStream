@@ -1,0 +1,12 @@
+{
+  "name": "music-streaming-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 scripts/dev.py",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "cd backend && ./venv/bin/python manage.py runserver 8000",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}

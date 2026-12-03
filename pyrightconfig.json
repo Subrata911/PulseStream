@@ -1,0 +1,11 @@
+{
+  "venvPath": "backend",
+  "venv": "venv",
+  "include": ["backend"],
+  "exclude": [
+    "backend/venv",
+    "frontend/node_modules",
+    "**/__pycache__"
+  ],
+  "extraPaths": ["backend"]
+}
